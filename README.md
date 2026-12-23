@@ -16,7 +16,7 @@ Structure
 
     labs/ – Individual exercises and labs.
     workshops/ – Practical coding workshops.
-    certification projects/ – Certification projects and independent implementations.
+    practice projects/ - Simple projects built for practice (Not related to the course)
 
 Goal
 
